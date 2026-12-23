@@ -1,20 +1,12 @@
-# Hello World
+# Spring Boot 构建示例
 
-用于验证 Flowline 从 GitHub 拉取 Java 项目并核对提交。项目使用 Java 17，且没有运行时依赖。
+这个分支使用 Spring Boot、Apache Commons Lang 和 JUnit Jupiter，演示依赖下载、三个单元测试和可执行 JAR 打包。程序在命令行打印问候语后退出，无需启动服务器。
 
-## 构建与运行
-
-安装 JDK 17 或更新版本及 Maven 3.9 后，在项目根目录运行
+使用 JDK 17 或 21 和 Maven 3.9 运行以下命令。
 
 ```sh
-mvn -B clean package
-java -jar target/hello-world.jar
+mvn -B clean verify
+java -jar target/spring-boot-demo.jar Flowline
 ```
 
-预期输出为 `Hello, World!`。
-
-也可以仅用 JDK 直接运行源文件。
-
-```sh
-java src/main/java/example/HelloWorld.java
-```
+最后一行应为 `Hello, Flowline!`。测试报告在 `target/surefire-reports/`。
