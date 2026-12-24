@@ -1,0 +1,12 @@
+{
+  "name": "flowline-frontend-demo",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "test:ci": "node --test --test-reporter=junit --test-reporter-destination=junit.xml",
+    "build": "node build.mjs"
+  },
+  "dependencies": { "pretty-bytes": "6.1.1" },
+  "devDependencies": { "esbuild": "0.25.12" }
+}
